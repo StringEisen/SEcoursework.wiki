@@ -1,0 +1,7 @@
+Welcome to the SEcoursework wiki!
+Currently, we have two branches on board: 
+* master: the Stop class record each time when train arrives.
+* advancedStop: the Stop class only store the time duration to the next stop, considering when adding a stop to the route, the arrival time of each station after the added stop should be changed correspondingly.
+**to group members**
+> feel free to ask me about the code
+
