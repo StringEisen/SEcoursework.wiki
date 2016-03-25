@@ -6,4 +6,5 @@ Currently, we have two branches on board:
 
 **To group members**
 > feel free to ask me about the code
+> point out errors at any time
 
